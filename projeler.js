@@ -33,11 +33,11 @@ const PROJELER = [
   {
     id: "asistan-pro",
     ad: "Asistan Pro",
-    surum: "v2.0",
+    surum: "v3.3",
     kategori: "Yardımcı Uygulamalar",
-    boyut: "~65 MB",
+    boyut: "~100 MB",
     dosya:
-      "https://github.com/ardafatih707-coder/arda-dev-studio/releases/download/v2.0/AsistanPro_Setup.exe",
+      "https://github.com/ardafatih707-coder/arda-dev-studio/releases/download/v3.3/AsistanPro_Setup.exe",
     kisaAciklama:
       "Uyandırma kelimesiyle çalışan, hibrit ses tanıma motoruna sahip Türkçe masaüstü asistanı. Konuşun, uygulamalarınız açılsın.",
     detayliAciklama:
@@ -60,6 +60,15 @@ const PROJELER = [
     ],
     etiketler: ["sesli asistan", "türkçe", "vosk", "yapay zeka", "otomasyon", "mikrofon"],
     surumNotlari: [
+      {
+        surum: "v3.3",
+        tarih: "2026-12-24",
+        maddeler: [
+          "Tek örnek kilidi kaynaklı bellek ve işlemci tüketimi giderildi (RAM ~68 MB, CPU ~%0.5)",
+          "Kapanışta kaynak temizliği ve düşük öncelik sınıfı iyileştirmeleri",
+          "Kurulum paketi yeniden derlendi",
+        ],
+      },
       {
         surum: "v2.0",
         tarih: "2026-12-23",
