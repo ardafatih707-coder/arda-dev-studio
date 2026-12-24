@@ -53,12 +53,36 @@ dosyasını güncellemek gerekir.
 
 ## Yayınlama
 
-Klasörü olduğu gibi herhangi bir statik barındırma hizmetine yükleyin
-(GitHub Pages, Netlify, Cloudflare Pages, kendi sunucunuz). Sunucu tarafı kod yoktur.
+Site GitHub Pages üzerinde yayınlanır: <https://ardafatih707-coder.github.io/arda-dev-studio/>
+
+Proje kökündeki **`yayinla.bat`** dosyasına çift tıklayın. Betik sırayla `git add .`,
+`git commit` ve `git push` çalıştırır; ardından siteyi tarayıcıda açmayı önerir.
+Commit mesajını boş bırakırsanız "Site guncellemesi" yazılır. Komut satırından
+mesaj vermek için: `yayinla.bat "Surum v3.4"`.
+
+Push sonrası GitHub Pages yeni içeriği ~40 saniye içinde yayınlar.
+
+Elle yayınlamak isterseniz:
+
+```
+cd site
+git add .
+git commit -m "Degisiklik aciklamasi"
+git push
+```
+
+**Önbellek:** `index.html` içindeki `style.css`, `projeler.js` ve `app.js` bağlantıları
+`?v=...` parametresi taşır. JS/CSS değiştiğinde bu değeri artırmazsanız tarayıcı eski
+dosyayı göstermeye devam eder.
+
+**Depo anahtarı:** `app.js` içindeki `DEPO_ANAHTARI` sürümlenmiştir. `projeler.js`
+verisi değiştiğinde anahtar sürümü de artırılmalıdır, aksi halde ziyaretçinin
+tarayıcısındaki eski kayıt yeni veriyi ezer.
 
 ## Notlar
 
 - Dış bağımlılık yok; yalnızca Google Fonts (`Plus Jakarta Sans`, `JetBrains Mono`) kullanılır.
 - Tema seçimi `localStorage`'da saklanır (`arda_dev_studio_tema_v1`).
-- Proje verisi anahtarı: `arda_dev_studio_projeler_v1`.
-- `indir/` içindeki `.exe` dosyalarını sürüm kontrolüne eklemeyin; boyutları büyüktür.
+- Proje verisi anahtarı: `arda_dev_studio_projeler_v3`.
+- `indir/` içindeki `.exe` dosyalarını sürüm kontrolüne eklemeyin; boyutları büyüktür
+  (`.gitignore` ile hariç tutulmuştur). Setup dosyaları GitHub Releases üzerinden sunulur.
