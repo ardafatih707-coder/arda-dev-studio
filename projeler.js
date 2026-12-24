@@ -15,7 +15,7 @@
                         "Oyun & Eğlence" | "Sistem Yardımcıları" |
                         "Yardımcı Uygulamalar"
      boyut            : "~65 MB"
-     dosya            : "indir/AsistanPro_Setup.exe"
+     dosya            : "https://.../AsistanPro_Setup.exe" (göreli veya tam URL)
      kisaAciklama     : kart üzerinde 2 satır
      detayliAciklama  : detay penceresinde tam metin
      ozellikler       : string dizisi (tik listesi)
@@ -36,7 +36,8 @@ const PROJELER = [
     surum: "v2.0",
     kategori: "Yardımcı Uygulamalar",
     boyut: "~65 MB",
-    dosya: "indir/AsistanPro_Setup.exe",
+    dosya:
+      "https://github.com/ardafatih707-coder/arda-dev-studio/releases/download/v2.0/AsistanPro_Setup.exe",
     kisaAciklama:
       "Uyandırma kelimesiyle çalışan, hibrit ses tanıma motoruna sahip Türkçe masaüstü asistanı. Konuşun, uygulamalarınız açılsın.",
     detayliAciklama:

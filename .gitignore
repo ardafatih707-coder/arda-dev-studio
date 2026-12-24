@@ -1,0 +1,4 @@
+# Setup dosyalari GitHub Release uzerinden sunulur, repoya girmez (100 MB siniri).
+indir/*.exe
+indir/*.msi
+indir/*.zip
