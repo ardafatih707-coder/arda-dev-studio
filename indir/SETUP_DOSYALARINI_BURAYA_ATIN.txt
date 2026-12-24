@@ -1,0 +1,39 @@
+========================================================================
+  ARDA DEV STUDIO — SETUP DOSYALARI
+========================================================================
+
+Bu klasöre setup dosyalarınızı bırakın.
+
+Örnek:
+  indir/AsistanPro_Setup.exe
+  indir/Uygulama2_Setup.exe
+
+projeler.js içindeki "dosya" alanı bu klasörü işaret eder:
+  dosya: "indir/AsistanPro_Setup.exe"
+
+------------------------------------------------------------------------
+ÖNEMLİ NOTLAR
+------------------------------------------------------------------------
+1) Dosya adları büyük/küçük harfe duyarlıdır. Linux tabanlı bir sunucuda
+   yayınlayacaksanız adları birebir aynı yazın.
+
+2) İndirme bağlantısı HTML "download" niteliği ile çalışır. Bu nitelik
+   yalnızca aynı kaynak (same-origin) üzerinden sunulan dosyalarda
+   tarayıcı tarafından dikkate alınır. Dosyaları sitenizle aynı alan adı
+   altında tutun.
+
+3) Setup dosyalarınızı kod imzalama sertifikasıyla imzalamanız önerilir.
+   İmzasız dosyalarda Windows SmartScreen "Kişisel bilgisayarınızı
+   korudu" uyarısı gösterebilir. Site bu durumda kullanıcıya adım adım
+   yönlendirme gösterir.
+
+4) Bu klasördeki .exe dosyaları sürüm kontrolüne (git) eklenmemelidir;
+   boyutları büyüktür ve her derlemede değişir.
+
+------------------------------------------------------------------------
+YENİ PROJE EKLEME
+------------------------------------------------------------------------
+Sitedeki "+ Yeni Proje Ekle" panelini açın, formu doldurun ve
+"Güncel projeler.js Dosyasını İndir" butonuyla dosyayı indirip
+projedeki projeler.js ile değiştirin. Setup dosyasını da bu klasöre
+kopyaladığınızda indirme bağlantısı hazır olur.

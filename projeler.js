@@ -1,0 +1,95 @@
+/* ============================================================================
+   ARDA DEV STUDIO — Proje Verisi
+   ----------------------------------------------------------------------------
+   Bu dosya mağazadaki tüm uygulamaların tek kaynağıdır.
+   Yeni proje eklemek için iki yol var:
+     1) Sitedeki "+ Yeni Proje Ekle" panelini kullanıp
+        "Güncel projeler.js Dosyasını İndir" ile bu dosyayı yenilemek.
+     2) Doğrudan bu dosyaya yeni bir nesne eklemek.
+
+   Şema:
+     id               : benzersiz kimlik (slug)
+     ad               : uygulama adı
+     surum            : "v2.0"
+     kategori         : "Yapay Zeka & Ses" | "Araçlar & Otomasyon" |
+                        "Oyun & Eğlence" | "Sistem Yardımcıları" |
+                        "Yardımcı Uygulamalar"
+     boyut            : "~65 MB"
+     dosya            : "indir/AsistanPro_Setup.exe"
+     kisaAciklama     : kart üzerinde 2 satır
+     detayliAciklama  : detay penceresinde tam metin
+     ozellikler       : string dizisi (tik listesi)
+     etiketler        : string dizisi (arama + chip)
+     surumNotlari     : [{ surum, tarih, maddeler: [] }]
+     sistem           : { os, mimari, kurulum }
+     renk             : "mavi" | "mor" | "yesil" | "turuncu" | "pembe" | "camgobegi"
+     ikon             : "mikrofon" | "terminal" | "oyun" | "sistem" | "yapayzeka" |
+                        "arac" | "kalkan" | "muzik" | "kod" | "bulut" | "kamera"
+     oneCikan         : boolean (vitrin bandında gösterilir)
+     eklenme          : "YYYY-AA-GG" (sıralama için)
+   ========================================================================== */
+
+const PROJELER = [
+  {
+    id: "asistan-pro",
+    ad: "Asistan Pro",
+    surum: "v2.0",
+    kategori: "Yardımcı Uygulamalar",
+    boyut: "~65 MB",
+    dosya: "indir/AsistanPro_Setup.exe",
+    kisaAciklama:
+      "Uyandırma kelimesiyle çalışan, hibrit ses tanıma motoruna sahip Türkçe masaüstü asistanı. Konuşun, uygulamalarınız açılsın.",
+    detayliAciklama:
+      "Asistan Pro, Windows 10/11 üzerinde arka planda kesintisiz çalışan Türkçe sesli komut asistanıdır. " +
+      "İnternet varken Google Web Speech API ile yüksek doğrulukla, internet yokken tamamen yerel Vosk modeliyle " +
+      "komutlarınızı tanır; bağlantı koptuğunda anında çevrimdışı motora geçer. " +
+      "Uyandırma kelimesi zorunluluğunu tek anahtarla kapatıp doğrudan komut moduna geçebilir, " +
+      "ufak telaffuz hatalarını bulanık eşleştirme ile tolere edebilirsiniz. " +
+      "Sesli komutlarla uygulama, dosya, klasör ve web sitesi açabilir; sistem sesini, medyayı, güç yönetimini " +
+      "ve ekranı kontrol edebilirsiniz. Tüm verileriniz %APPDATA% altında yerel kalır, hiçbir telemetri gönderilmez.",
+    ozellikler: [
+      "Hibrit ses motoru: çevrimiçi Google + çevrimdışı Vosk, otomatik geçiş",
+      "Uyandırma kelimesi opsiyonel — doğrudan komut modu",
+      "Bulanık eşleştirme ile telaffuz hatalarını tolere etme (%65 / %75 eşik)",
+      "Ses, medya, güç yönetimi ve ekran için 14 hazır sistem komutu",
+      "Çoklu komut: aynı cümleye bağlı tüm uygulamaları sırayla başlatma",
+      "Google ve YouTube üzerinde sesli arama",
+      "Sistem tepsisi, otomatik başlatma ve modern karanlık/aydınlık tema",
+      "Kalıcı geçmiş, kaçan komut listesi ve tek tıkla geri alma",
+    ],
+    etiketler: ["sesli asistan", "türkçe", "vosk", "yapay zeka", "otomasyon", "mikrofon"],
+    surumNotlari: [
+      {
+        surum: "v2.0",
+        tarih: "2026-12-23",
+        maddeler: [
+          "Authenticode imzalama altyapısı ve Inno Setup kurulum sihirbazı",
+          "Veri dosyaları %APPDATA%\\AsistanPro altına taşındı (Program Files izin hatası giderildi)",
+          "Kaçan komut listesi ve tek tıkla geri alma",
+          "Menüde yumuşak sayfa geçiş animasyonu",
+        ],
+      },
+      {
+        surum: "v1.5",
+        tarih: "2026-12-22",
+        maddeler: [
+          "Çoklu (many-to-many) komut yapısı ve UUID tabanlı kayıtlar",
+          "Uyandırma kelimesi zorunluluğu anahtarı",
+          "Bulanık eşleştirme ve Türkçe karakter sadeleştirme",
+        ],
+      },
+    ],
+    sistem: {
+      os: "Windows 10 / 11 (64-bit)",
+      mimari: "x64",
+      kurulum: "Setup.exe (Inno Setup)",
+    },
+    renk: "mavi",
+    ikon: "mikrofon",
+    oneCikan: true,
+    eklenme: "2026-12-23",
+  },
+];
+
+/* Diğer betiklerin güvenle okuyabilmesi için global referans. */
+window.PROJELER = PROJELER;

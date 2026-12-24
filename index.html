@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="cyber">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07090d" />
+  <meta name="description" content="Arda Dev Studio — kişisel yazılım mağazası. Windows uygulamalarını tek merkezden keşfedin ve indirin." />
+  <title>Arda Dev Studio — Kişisel Yazılım Mağazası</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css?v=20261224" />
+</head>
+<body>
+  <!-- Dekoratif arka plan katmanı -->
+  <div class="arka-plan" aria-hidden="true">
+    <span class="isik isik-1"></span>
+    <span class="isik isik-2"></span>
+    <span class="isik isik-3"></span>
+    <span class="izgara-desen"></span>
+  </div>
+
+  <!-- ====================================================================
+       ÜST MENÜ
+       ==================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="navbar-ic">
+      <a class="marka" href="#vitrin" aria-label="Arda Dev Studio ana sayfa">
+        <span class="marka-logo" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop offset="0" stop-color="currentColor" stop-opacity="1" />
+                <stop offset="1" stop-color="currentColor" stop-opacity="0.55" />
+              </linearGradient>
+            </defs>
+            <rect x="1" y="1" width="30" height="30" rx="9" stroke="url(#logoGrad)" stroke-width="1.6" opacity="0.55" />
+            <path d="M10 22.5 16 9.5l6 13" stroke="url(#logoGrad)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12.6 18.4h6.8" stroke="url(#logoGrad)" stroke-width="2.1" stroke-linecap="round" />
+            <circle cx="16" cy="9.5" r="1.9" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="marka-metin">
+          <strong>ARDA DEV STUDIO</strong>
+          <small>Yazılım Merkezi</small>
+        </span>
+      </a>
+
+      <div class="arama-kap" id="arama-kap">
+        <span class="arama-ikon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.6-3.6" />
+          </svg>
+        </span>
+        <input
+          type="search"
+          id="arama"
+          class="arama-girdi"
+          placeholder="Uygulama, açıklama veya etiket ara…"
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="Uygulama ara"
+        />
+        <button type="button" class="arama-temizle" id="arama-temizle" hidden aria-label="Aramayı temizle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+        <kbd class="arama-kisayol" id="arama-kisayol">Ctrl K</kbd>
+      </div>
+
+      <div class="navbar-sag">
+        <div class="tema-secici" role="group" aria-label="Tema seçici">
+          <button type="button" class="tema-btn" data-tema="cyber" title="Karanlık (Cyber Dark)" aria-label="Karanlık tema">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
+            </svg>
+          </button>
+          <button type="button" class="tema-btn" data-tema="midnight" title="Gece Mavisi (Midnight)" aria-label="Gece mavisi tema">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6 17 7M7 17l-1.4 1.4" />
+              <circle cx="12" cy="12" r="3.6" />
+            </svg>
+          </button>
+          <button type="button" class="tema-btn" data-tema="light" title="Aydınlık (Clean Light)" aria-label="Aydınlık tema">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4.2" />
+              <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6" />
+            </svg>
+          </button>
+        </div>
+
+        <button type="button" class="btn btn-yonetici" id="yeni-proje-btn" aria-haspopup="dialog">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="10.5" width="16" height="10" rx="2.4" />
+            <path d="M8 10.5V7.6a4 4 0 0 1 8 0v2.9" />
+            <circle cx="12" cy="15.5" r="1.4" />
+          </svg>
+          <span>Yönetici</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="icerik">
+    <!-- ==================================================================
+         ÖNE ÇIKAN VİTRİN
+         ================================================================== -->
+    <section class="vitrin" id="vitrin" aria-label="Öne çıkan yazılım"></section>
+
+    <!-- ==================================================================
+         STÜDYO İSTATİSTİK ŞERİDİ
+         ================================================================== -->
+    <section class="istatistik-seridi" id="istatistikler" aria-label="Stüdyo istatistikleri"></section>
+
+    <!-- ==================================================================
+         MAĞAZA
+         ================================================================== -->
+    <section class="magaza" aria-label="Uygulama mağazası">
+      <div class="magaza-baslik">
+        <div>
+          <h2 class="bolum-baslik">Tüm Uygulamalar</h2>
+          <p class="bolum-alt">Kendi ürettiğim Windows yazılımları — hepsi ücretsiz, reklamsız ve doğrudan kurulumlu.</p>
+        </div>
+      </div>
+
+      <div class="magaza-arac">
+        <div class="kategori-sekmeleri" id="kategori-sekmeleri" role="tablist" aria-label="Kategori filtreleri"></div>
+
+        <div class="siralama-kap">
+          <label for="siralama" class="siralama-etiket">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 7h13M4 12h9M4 17h5" />
+              <path d="m17 14 3 3 3-3" transform="translate(-2 0)" />
+            </svg>
+            Sırala
+          </label>
+          <select id="siralama" class="siralama-secim">
+            <option value="yeni">En Yeniler</option>
+            <option value="isim">İsme Göre (A-Z)</option>
+            <option value="oneCikan">Öne Çıkanlar</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="sonuc-bilgi" id="sonuc-bilgi" aria-live="polite"></p>
+
+      <div class="uygulama-izgara" id="uygulama-izgara"></div>
+
+      <div class="bos-durum" id="bos-durum" hidden>
+        <span class="bos-ikon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.6-3.6" />
+          </svg>
+        </span>
+        <h3>Sonuç bulunamadı</h3>
+        <p>Arama terimini veya kategori filtresini değiştirmeyi deneyin.</p>
+        <button type="button" class="btn btn-hayalet" id="filtre-sifirla">Filtreleri sıfırla</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <div class="alt-bilgi-ic">
+      <p><strong>ARDA DEV STUDIO</strong> — Kişisel yazılım mağazası ve geliştirici stüdyosu.</p>
+      <p class="alt-mono">Tüm uygulamalar ücretsiz &amp; reklamsız · Windows 10/11 · x64</p>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       UYGULAMA DETAY PENCERESİ
+       ==================================================================== -->
+  <div class="modal-katman" id="detay-modal" hidden>
+    <div class="modal-arka" data-kapat="detay"></div>
+    <div class="modal detay-modal" role="dialog" aria-modal="true" aria-labelledby="detay-baslik" tabindex="-1">
+      <button type="button" class="modal-kapat" data-kapat="detay" aria-label="Pencereyi kapat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+      <div class="detay-icerik" id="detay-icerik"></div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       YÖNETİCİ GİRİŞİ (ŞİFRE KAPISI)
+       ==================================================================== -->
+  <div class="modal-katman" id="yonetici-giris-modal" hidden>
+    <div class="modal-arka" data-kapat="yonetici-giris"></div>
+    <div class="modal yonetici-giris" role="dialog" aria-modal="true" aria-labelledby="yonetici-giris-baslik" tabindex="-1">
+      <button type="button" class="modal-kapat" data-kapat="yonetici-giris" aria-label="Pencereyi kapat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+
+      <div class="yonetici-giris-ikon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="4" y="10.5" width="16" height="10" rx="2.4" />
+          <path d="M8 10.5V7.6a4 4 0 0 1 8 0v2.9" />
+          <circle cx="12" cy="15.5" r="1.4" />
+        </svg>
+      </div>
+
+      <h2 id="yonetici-giris-baslik">Yönetici Girişi</h2>
+      <p class="yonetici-giris-alt">Proje oluşturucuya erişmek için yönetici şifresini girin.</p>
+
+      <form class="yonetici-giris-form" id="yonetici-giris-form" novalidate>
+        <label class="sr-only" for="yonetici-sifre">Yönetici şifresi</label>
+        <div class="sifre-kutu">
+          <input
+            type="password"
+            id="yonetici-sifre"
+            name="sifre"
+            placeholder="Şifre"
+            autocomplete="current-password"
+            spellcheck="false"
+            maxlength="64"
+            required
+          />
+          <button type="button" class="sifre-goz" id="sifre-goz" aria-label="Şifreyi göster" aria-pressed="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" />
+              <circle cx="12" cy="12" r="2.8" />
+            </svg>
+          </button>
+        </div>
+        <p class="yonetici-giris-hata" id="yonetici-giris-hata" role="alert" hidden></p>
+        <button type="submit" class="btn btn-birincil yonetici-giris-btn" id="yonetici-giris-btn">
+          <span>Giriş Yap</span>
+        </button>
+      </form>
+
+      <p class="yonetici-giris-not">Bu alan yalnızca site sahibine açıktır.</p>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       PROJE OLUŞTURUCU SİHİRBAZI (YÖNETİCİ)
+       ==================================================================== -->
+  <div class="modal-katman" id="olusturucu-modal" hidden>
+    <div class="modal-arka" data-kapat="olusturucu"></div>
+    <div class="modal olusturucu-modal" role="dialog" aria-modal="true" aria-labelledby="olusturucu-baslik" tabindex="-1">
+      <header class="olusturucu-ust">
+        <div>
+          <span class="rozet rozet-yonetici-rozet">Yönetici Paneli</span>
+          <h2 id="olusturucu-baslik">Proje Oluşturucu Sihirbazı</h2>
+          <p>Formu doldurun, sağdaki canlı önizlemede kartın nasıl görüneceğini anında görün.</p>
+        </div>
+        <button type="button" class="modal-kapat" data-kapat="olusturucu" aria-label="Pencereyi kapat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </header>
+
+      <div class="olusturucu-govde">
+        <form class="proje-form" id="proje-form" novalidate>
+          <div class="form-izgara">
+            <div class="alan">
+              <label for="f-ad">Uygulama Adı <span class="zorunlu">*</span></label>
+              <input type="text" id="f-ad" name="ad" placeholder="Örn: Asistan Pro" required maxlength="60" />
+            </div>
+
+            <div class="alan">
+              <label for="f-surum">Sürüm <span class="zorunlu">*</span></label>
+              <input type="text" id="f-surum" name="surum" placeholder="v1.0" required maxlength="16" />
+            </div>
+
+            <div class="alan">
+              <label for="f-kategori">Kategori <span class="zorunlu">*</span></label>
+              <select id="f-kategori" name="kategori" required>
+                <option value="Yapay Zeka &amp; Ses">Yapay Zeka &amp; Ses</option>
+                <option value="Araçlar &amp; Otomasyon">Araçlar &amp; Otomasyon</option>
+                <option value="Oyun &amp; Eğlence">Oyun &amp; Eğlence</option>
+                <option value="Sistem Yardımcıları">Sistem Yardımcıları</option>
+                <option value="Yardımcı Uygulamalar">Yardımcı Uygulamalar</option>
+              </select>
+            </div>
+
+            <div class="alan">
+              <label for="f-boyut">Dosya Boyutu <span class="zorunlu">*</span></label>
+              <input type="text" id="f-boyut" name="boyut" placeholder="45 MB" required maxlength="24" />
+            </div>
+
+            <div class="alan alan-genis">
+              <label for="f-dosya">Setup Dosya Yolu / Linki <span class="zorunlu">*</span></label>
+              <input
+                type="text"
+                id="f-dosya"
+                name="dosya"
+                placeholder="indir/YeniUygulamam_Setup.exe"
+                required
+                maxlength="200"
+              />
+              <small class="alan-ipucu">indir/ klasörüne bıraktığınız dosyanın adını yazın.</small>
+            </div>
+
+            <div class="alan alan-genis">
+              <label for="f-kisa">Kısa Açıklama <span class="zorunlu">*</span></label>
+              <textarea id="f-kisa" name="kisaAciklama" rows="2" placeholder="Kart üzerinde görünecek 1-2 cümlelik tanıtım." required maxlength="180"></textarea>
+              <small class="alan-ipucu"><span id="kisa-sayac">0</span>/180 karakter</small>
+            </div>
+
+            <div class="alan alan-genis">
+              <label for="f-detayli">Detaylı Açıklama</label>
+              <textarea id="f-detayli" name="detayliAciklama" rows="3" placeholder="Detay penceresinde görünecek tam açıklama." maxlength="1200"></textarea>
+            </div>
+
+            <div class="alan alan-genis">
+              <label for="f-ozellikler">Özellikler</label>
+              <textarea id="f-ozellikler" name="ozellikler" rows="3" placeholder="Virgülle ayırın: Hibrit ses motoru, Sistem tepsisi, Otomatik başlatma"></textarea>
+              <small class="alan-ipucu">Virgülle ayırdığınız her madde tik listesine dönüşür.</small>
+            </div>
+
+            <div class="alan alan-genis">
+              <label for="f-notlar">Sürüm Notları</label>
+              <textarea id="f-notlar" name="surumNotlari" rows="3" placeholder="Virgülle ayırın: İlk yayın, Karanlık tema eklendi, Hata düzeltmeleri"></textarea>
+              <small class="alan-ipucu">Girilen sürüm numarasıyla birlikte changelog kaydı oluşturulur.</small>
+            </div>
+
+            <div class="alan alan-genis">
+              <label for="f-etiketler">Etiketler</label>
+              <input type="text" id="f-etiketler" name="etiketler" placeholder="Virgülle ayırın: sesli asistan, otomasyon, türkçe" maxlength="160" />
+            </div>
+
+            <div class="alan">
+              <label for="f-ikon">Kart İkonu</label>
+              <select id="f-ikon" name="ikon">
+                <option value="mikrofon">Mikrofon</option>
+                <option value="terminal">Terminal</option>
+                <option value="oyun">Oyun</option>
+                <option value="sistem">Sistem</option>
+                <option value="yapayzeka">Yapay Zeka</option>
+                <option value="arac">Araç</option>
+                <option value="kalkan">Kalkan</option>
+                <option value="muzik">Müzik</option>
+                <option value="kod">Kod</option>
+                <option value="bulut">Bulut</option>
+                <option value="kamera">Kamera</option>
+              </select>
+            </div>
+
+            <div class="alan">
+              <label>Kart Rengi</label>
+              <div class="renk-secici" id="renk-secici" role="radiogroup" aria-label="Kart rengi">
+                <button type="button" class="renk-nokta" data-renk="mavi" role="radio" aria-checked="true" aria-label="Mavi" title="Mavi"></button>
+                <button type="button" class="renk-nokta" data-renk="mor" role="radio" aria-checked="false" aria-label="Mor" title="Mor"></button>
+                <button type="button" class="renk-nokta" data-renk="yesil" role="radio" aria-checked="false" aria-label="Yeşil" title="Yeşil"></button>
+                <button type="button" class="renk-nokta" data-renk="turuncu" role="radio" aria-checked="false" aria-label="Turuncu" title="Turuncu"></button>
+                <button type="button" class="renk-nokta" data-renk="pembe" role="radio" aria-checked="false" aria-label="Pembe" title="Pembe"></button>
+                <button type="button" class="renk-nokta" data-renk="camgobegi" role="radio" aria-checked="false" aria-label="Camgöbeği" title="Camgöbeği"></button>
+              </div>
+              <input type="hidden" id="f-renk" name="renk" value="mavi" />
+            </div>
+
+            <div class="alan alan-genis">
+              <label class="anahtar-alan" for="f-onecikan">
+                <span>
+                  <strong>Öne Çıkan Yap</strong>
+                  <small>İşaretlenirse uygulama üstteki vitrin bandında sergilenir.</small>
+                </span>
+                <span class="anahtar">
+                  <input type="checkbox" id="f-onecikan" name="oneCikan" />
+                  <span class="anahtar-iz" aria-hidden="true"></span>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <p class="form-uyari" id="form-uyari" role="alert" hidden></p>
+
+          <div class="form-eylemler">
+            <button type="button" class="btn btn-birincil" id="listeye-ekle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+              Listeye Ekle (Canlı Test)
+            </button>
+            <button type="button" class="btn btn-vurgu-2" id="projeler-js-indir">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12" />
+                <path d="m7 11 5 5 5-5" />
+                <path d="M4 20h16" />
+              </svg>
+              Güncel projeler.js Dosyasını İndir
+            </button>
+            <button type="button" class="btn btn-hayalet" id="form-sifirla">Formu Temizle</button>
+            <button type="button" class="btn btn-tehlike" id="varsayilana-don" title="localStorage'daki değişiklikleri siler">
+              Varsayılanlara Dön
+            </button>
+          </div>
+        </form>
+
+        <aside class="onizleme-kap" aria-label="Canlı önizleme">
+          <div class="onizleme-baslik">
+            <span class="nokta yesil"></span>
+            <span>Canlı Önizleme</span>
+          </div>
+          <div class="onizleme-govde" id="onizleme"></div>
+          <p class="onizleme-not">Kart, mağazada tam olarak bu şekilde görünecek.</p>
+        </aside>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       AKILLI İNDİRME BİLDİRİMİ
+       ==================================================================== -->
+  <aside class="indirme-bildirimi" id="indirme-bildirimi" role="status" aria-live="polite" hidden>
+    <div class="bildirim-ust">
+      <span class="bildirim-ikon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 3v12" />
+          <path d="m7 11 5 5 5-5" />
+          <path d="M4 20h16" />
+        </svg>
+      </span>
+      <div>
+        <strong>İndirme Başladı!</strong>
+        <span class="bildirim-dosya" id="bildirim-dosya">Setup dosyası</span>
+      </div>
+      <button type="button" class="bildirim-kapat" id="bildirim-kapat" aria-label="Bildirimi kapat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+    </div>
+    <p class="bildirim-metin">
+      Kurulum dosyasını açtığınızda Windows <strong>"Kişisel bilgisayarınızı korudu"</strong> uyarısı verirse:
+    </p>
+    <ol class="bildirim-adimlar">
+      <li><span class="adim-no">1</span> <strong>"Ek bilgi"</strong> yazısına tıklayın.</li>
+      <li><span class="adim-no">2</span> <strong>"Yine de çalıştır"</strong> butonuna basın.</li>
+    </ol>
+    <p class="bildirim-alt">Kurulum sihirbazı Türkçe olarak açılır ve birkaç saniyede tamamlanır.</p>
+  </aside>
+
+  <!-- Kısa bildirim -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="projeler.js?v=20261224"></script>
+  <script src="app.js?v=20261224"></script>
+</body>
+</html>
