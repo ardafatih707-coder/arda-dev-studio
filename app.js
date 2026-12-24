@@ -11,7 +11,7 @@
   /* -------------------------------------------------------------------------
      SABİTLER
      ------------------------------------------------------------------------- */
-  const DEPO_ANAHTARI = "arda_dev_studio_projeler_v1";
+  const DEPO_ANAHTARI = "arda_dev_studio_projeler_v2";
   const TEMA_ANAHTARI = "arda_dev_studio_tema_v1";
   const TUMU = "Tümü";
 
