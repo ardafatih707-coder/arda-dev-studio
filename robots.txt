@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /indir/
 
-Sitemap: https://ardafatih707-coder.github.io/arda-dev-studio/sitemap.xml
+Sitemap: https://ardadevstudio.is-a.dev/sitemap.xml
