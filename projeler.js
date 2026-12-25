@@ -33,11 +33,11 @@ const PROJELER = [
   {
     id: "asistan-pro",
     ad: "Asistan Pro",
-    surum: "v3.5.1",
+    surum: "v3.6.0",
     kategori: "Yardımcı Uygulamalar",
     boyut: "~100 MB",
     dosya:
-      "https://github.com/ardafatih707-coder/arda-dev-studio/releases/download/v3.5.1/AsistanPro_Setup.exe",
+      "https://github.com/ardafatih707-coder/arda-dev-studio/releases/download/v3.6.0/AsistanPro_Setup.exe",
     kisaAciklama:
       "Uyandırma kelimesiyle çalışan, hibrit ses tanıma motoruna sahip Türkçe masaüstü asistanı. Konuşun, uygulamalarınız açılsın.",
     detayliAciklama:
@@ -57,9 +57,25 @@ const PROJELER = [
       "Google ve YouTube üzerinde sesli arama",
       "Sistem tepsisi, otomatik başlatma ve modern karanlık/aydınlık tema",
       "Kalıcı geçmiş, kaçan komut listesi ve tek tıkla geri alma",
+      "Ekran OCR: ekrandaki yazıyı okuyup Türkçeye çevirerek sesli okuma",
+      "Akıllı makro: tek komuta ardışık klavye/fare adımları bağlama",
+      "Canlı bilgi: hava durumu, döviz, altın, haber özeti ve saat",
+      "Zamanlanmış görevler, mini durum çubuğu ve saat bazlı karşılama",
     ],
     etiketler: ["sesli asistan", "türkçe", "vosk", "yapay zeka", "otomasyon", "mikrofon"],
     surumNotlari: [
+      {
+        surum: "v3.6.0",
+        tarih: "2026-12-25",
+        maddeler: [
+          "Ekran OCR: ekrandaki yazıyı okuyup Türkçeye çevirerek sesli okur (rapidocr, tesseract veya Windows OCR)",
+          "Akıllı makro ve otomasyon: tek komuta ardışık tuş, bekleme, yazma ve uygulama açma adımları; 'yazdır' ve 'enter'a bas' komutları",
+          "Canlı bilgi: hava durumu, dolar/euro, altın, haber özeti ve saat/tarih komutları",
+          "Zamanlanmış görevler sekmesi: saat bazlı otomatik uygulama açma, kapatma, kilit ve komut çalıştırma",
+          "Mini durum çubuğu: ekranın üst ortasında sürüklenebilir, yarı saydam, tek tıkla sessize alma",
+          "Bildirim sesleri ve saate göre açılış karşılaması (Günaydın / İyi günler / İyi akşamlar)",
+        ],
+      },
       {
         surum: "v3.5.1",
         tarih: "2026-12-25",
