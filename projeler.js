@@ -33,11 +33,11 @@ const PROJELER = [
   {
     id: "asistan-pro",
     ad: "Asistan Pro",
-    surum: "v3.6.0",
+    surum: "v4.0.0",
     kategori: "Yardımcı Uygulamalar",
-    boyut: "~100 MB",
+    boyut: "~190 MB",
     dosya:
-      "https://github.com/ardafatih707-coder/arda-dev-studio/releases/download/v3.6.0/AsistanPro_Setup.exe",
+      "https://github.com/ardafatih707-coder/arda-dev-studio/releases/download/v4.0.0/AsistanPro_Setup.exe",
     kisaAciklama:
       "Uyandırma kelimesiyle çalışan, hibrit ses tanıma motoruna sahip Türkçe masaüstü asistanı. Konuşun, uygulamalarınız açılsın.",
     detayliAciklama:
@@ -61,9 +61,22 @@ const PROJELER = [
       "Akıllı makro: tek komuta ardışık klavye/fare adımları bağlama",
       "Canlı bilgi: hava durumu, döviz, altın, haber özeti ve saat",
       "Zamanlanmış görevler, mini durum çubuğu ve saat bazlı karşılama",
+      "Sohbet hafızası, dosya arama, şifre/QR/hesap üreticileri ve pomodoro",
     ],
     etiketler: ["sesli asistan", "türkçe", "vosk", "yapay zeka", "otomasyon", "mikrofon"],
     surumNotlari: [
+      {
+        surum: "v4.0.0",
+        tarih: "2026-12-25",
+        maddeler: [
+          "Akıllı sohbet hafızası: son 5 mesajı hatırlayıp bağlamsal takip yapar, 'sohbet hafızasını sıfırla' ile temizlenir",
+          "Sesli dosya arama: Masaüstü, Belgeler ve İndirilenler içinde arar, bulduğu dosyayı Gezgin'de seçili açar",
+          "Panoya üreticiler: 16 haneli güçlü şifre, QR kod (masaüstüne QR_Kod.png) ve güvenli AST tabanlı sesli hesap makinesi",
+          "Pencere yöneticisi: aktif pencereyi kapat, küçült, tam ekran yap ve onaylı geri dönüşüm kutusu boşaltma",
+          "Pomodoro odak modu: 25 dakika odak + otomatik 5 dakika mola sayacı",
+          "İstatistikler sayfası: toplam kullanım, en çok çalışan komut ve kazanılan tahmini süre çubukları",
+        ],
+      },
       {
         surum: "v3.6.0",
         tarih: "2026-12-25",
