@@ -2626,3 +2626,56 @@ html[data-tema="light"] .modal-arka {
     display: none !important;
   }
 }
+
+/* ---------------------------------------------------------------------------
+   HAKKINDA (statik SEO içeriği)
+   --------------------------------------------------------------------------- */
+.hakkinda {
+  max-width: var(--icerik-genislik);
+  margin: 8px auto 0;
+  padding: 26px 28px;
+  border: 1px solid var(--cizgi);
+  border-radius: var(--yaricap-lg);
+  background: var(--panel);
+  backdrop-filter: blur(14px);
+}
+
+.hakkinda-baslik {
+  margin: 0 0 14px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--metin);
+}
+
+.hakkinda-metin {
+  margin: 0 0 12px;
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: var(--metin-soluk);
+}
+
+.hakkinda-metin:last-child {
+  margin-bottom: 0;
+}
+
+.hakkinda-metin strong {
+  color: var(--metin);
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .hakkinda {
+    padding: 20px 18px;
+    border-radius: var(--yaricap-md);
+  }
+
+  .hakkinda-baslik {
+    font-size: 17px;
+  }
+
+  .hakkinda-metin {
+    font-size: 13.5px;
+  }
+}
+

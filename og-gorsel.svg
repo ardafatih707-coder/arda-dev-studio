@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="zemin" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#07090d"/>
+      <stop offset="1" stop-color="#0b0f16"/>
+    </linearGradient>
+    <linearGradient id="vurgu" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#zemin)"/>
+  <circle cx="1050" cy="90" r="240" fill="#34d399" opacity="0.10"/>
+  <circle cx="140" cy="560" r="220" fill="#22d3ee" opacity="0.08"/>
+  <g transform="translate(96 150)">
+    <rect x="0" y="0" width="96" height="96" rx="26" fill="none" stroke="url(#vurgu)" stroke-width="4" opacity="0.6"/>
+    <path d="M26 70 48 26l22 44" fill="none" stroke="url(#vurgu)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M34 56h28" fill="none" stroke="url(#vurgu)" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="48" cy="26" r="5.5" fill="#34d399"/>
+  </g>
+  <text x="96" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="800" fill="#eef2f8">Arda Dev Studio</text>
+  <text x="96" y="400" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="500" fill="#97a3b6">Türkçe Windows Yazılım Mağazası</text>
+  <text x="96" y="480" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="400" fill="#6b7788">Asistan Pro · Türkçe sesli asistan · Ücretsiz indirme</text>
+  <rect x="96" y="520" width="220" height="6" rx="3" fill="url(#vurgu)"/>
+</svg>
