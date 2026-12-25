@@ -33,11 +33,11 @@ const PROJELER = [
   {
     id: "asistan-pro",
     ad: "Asistan Pro",
-    surum: "v3.4",
+    surum: "v3.5",
     kategori: "Yardımcı Uygulamalar",
     boyut: "~100 MB",
     dosya:
-      "https://github.com/ardafatih707-coder/arda-dev-studio/releases/download/v3.4/AsistanPro_Setup.exe",
+      "https://github.com/ardafatih707-coder/arda-dev-studio/releases/download/v3.5/AsistanPro_Setup.exe",
     kisaAciklama:
       "Uyandırma kelimesiyle çalışan, hibrit ses tanıma motoruna sahip Türkçe masaüstü asistanı. Konuşun, uygulamalarınız açılsın.",
     detayliAciklama:
@@ -60,6 +60,20 @@ const PROJELER = [
     ],
     etiketler: ["sesli asistan", "türkçe", "vosk", "yapay zeka", "otomasyon", "mikrofon"],
     surumNotlari: [
+      {
+        surum: "v3.5",
+        tarih: "2026-12-25",
+        maddeler: [
+          "Sesli not: \"not al ...\" dediğinizde masaüstündeki Asistan_Notlari.txt dosyasına tarih-saat damgasıyla eklenir",
+          "Akıllı hatırlatıcı ve sayaç: \"5 dakika sonra hatırlat ...\" veya \"30 saniye sayaç kur\" ile popup ve sesli uyarı",
+          "Pano okuyucu: \"kopyaladığımı oku\" ile panodaki metin seslendirilir",
+          "Anlık çeviri: \"ingilizceye çevir\" / \"türkçeye çevir\" ile panodaki metin çevrilip okunur",
+          "Sistem durumu: \"sistem durumu\" ile işlemci, bellek ve pil yüzdesi sesli özetlenir",
+          "Oyun koruması: kapatma, yeniden başlatma, uyku ve masaüstü komutları kilitlenebilir",
+          "Bas-Konuş (F8): yalnızca tuşa basılı tutulduğunda dinler, sessizlikte sıfır işlemci",
+          "Yapay zeka: isteğe bağlı Gemini veya Groq API anahtarıyla \"yapay zekaya sor ...\" komutu",
+        ],
+      },
       {
         surum: "v3.4",
         tarih: "2026-12-25",
